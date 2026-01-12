@@ -1,0 +1,3 @@
+SecurityEvent
+| where EventID == 4732
+| where TargetAccount == "Builtin\\Administrators"

@@ -1,0 +1,5 @@
+let s2OperationNames = dynamic(["microsoft.compute/virtualmachines/write"]);
+let starttime = 7d;
+let endtime = 1d;
+let timeframe = 1d;
+let TimeSeriesData = AzureActivity
